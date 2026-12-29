@@ -1,0 +1,4 @@
+langgraph>=1.0
+langchain-openai>=1.0
+streamlit>=1.50
+pandas>=2.2
